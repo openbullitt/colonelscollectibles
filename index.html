@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colonel's Collectibles | Magic, Pokémon &amp; Sports Cards</title>
+<meta name="description" content="Colonel's Collectibles: Magic: The Gathering, Pokémon, and Kentucky school and pro team cards. See events and current eBay listings.">
+<meta property="og:title" content="Colonel's Collectibles">
+<meta property="og:description" content="Magic: The Gathering, Pokémon and Kentucky sports cards.">
+<meta property="og:url" content="https://colonelscollectibles.com/">
+<link rel="canonical" href="https://colonelscollectibles.com/">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="pile" aria-hidden="true"></div>
+<header class="top">
+  <a class="brand" href="#home"><img src="assets/logo.webp" alt="Colonel's Collectibles home" width="54" height="54"></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#collections">Collections</a><a href="#events">Shows</a><a href="#shop">eBay</a><a href="#storefront">Store</a><a href="#contact" class="btn small">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <h1 class="sr">Colonel's Collectibles</h1>
+  <img class="hero-logo" src="assets/logo.webp" alt="Colonel's Collectibles" width="900" height="900">
+  <p><a class="btn" href="#shop">Shop the eBay listings</a> <a class="btn ghost" href="#events">Upcoming shows</a></p>
+</section>
+
+<section id="collections" class="box">
+  <h2>Collections</h2>
+  <div class="panels">
+    <button class="tile" data-jump="mtg"><div class="fan" data-fan="mtg"></div><h3>Magic: The Gathering</h3></button>
+    <button class="tile" data-jump="pokemon"><div class="fan" data-fan="pokemon"></div><h3>Pokémon</h3></button>
+    <button class="tile" data-jump="ky"><div class="fan" data-fan="sports"></div><h3>Kentucky Sports</h3></button>
+  </div>
+  <p class="label">Schools</p><div class="teams" id="schools"></div>
+  <p class="label">Pro teams</p><div class="teams" id="pros"></div>
+</section>
+
+<section id="events" class="box">
+  <h2>Upcoming shows</h2>
+  <div id="next" class="next" hidden></div>
+  <div id="event-list" class="grid"></div>
+</section>
+
+<section id="shop" class="box">
+  <h2>On eBay now</h2>
+  <p class="sub" id="updated"></p>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search listings" aria-label="Search listings">
+    <select id="sort" aria-label="Sort listings"><option value="">Default order</option><option value="up">Price: low to high</option><option value="down">Price: high to low</option></select>
+  </div>
+  <div class="chips" id="shop-filters"></div>
+  <div id="items" class="grid"></div>
+  <p class="center"><button class="btn ghost" id="more" hidden>Show more</button> <a class="btn" id="store" target="_blank" rel="noopener" hidden>Visit our eBay store</a></p>
+</section>
+
+<section id="storefront" class="box center">
+  <h2>Online store</h2>
+  <p class="soon">Coming soon</p>
+</section>
+
+<section id="contact" class="box">
+  <h2>Contact us</h2>
+  <form id="form">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Topic<select name="topic"><option>Question about a listing</option><option>Looking for a card</option><option>Selling or trading cards</option><option>Events</option><option>Other</option></select></label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit">Send message</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p id="social"></p>
+  <p>© <span id="year"></span> Colonel's Collectibles</p>
+  <a class="hokc" href="https://www.kycolonels.org/" target="_blank" rel="noopener">
+    <span>A portion of our sales benefit the Honorable Order of Kentucky Colonels Good Works Program</span>
+    <img src="assets/hokc.png" alt="Honorable Order of Kentucky Colonels" width="140">
+  </a>
+  <p class="fine">School and team names and logos are the property of their respective schools and teams. Pokémon card images © Nintendo, Creatures and GAME FREAK. Magic: The Gathering card images © Wizards of the Coast, served by Scryfall. Vintage sports card scans via Wikimedia. All other trademarks belong to their owners. Colonel's Collectibles is independently owned.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
